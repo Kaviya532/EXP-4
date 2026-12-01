@@ -1,4 +1,3 @@
-<img width="1592" height="760" alt="image" src="https://github.com/user-attachments/assets/d271fa68-a5f5-4e4f-832e-529e1aa37eff" /># EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
 | Kaviya K | | 26018356 | |
 |---|---|---|---|
